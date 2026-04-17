@@ -1,0 +1,311 @@
+date_time,Transaction ID,Email,Merchant Name,Store,Transaction Type,Wallet Name,Amount (IDR),Remaining Balance (IDR),Amount (Pts),Remaining Balance (Pts),Bill Number,Status
+1/1/23 8:36,123000000000900,ade.sutanto@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,500137,100,500137,BILL-2026-X9K2L1,accepted
+1/1/23 23:13,123000000000901,ade.sutanto@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,500037000,50,500037,BILL-2026-M4N5B6,accepted
+1/1/23 6:22,123000000000902,ade.sutanto@mail.com,TAD Membership,Mobile App,Ovo,,216164,0,0,0,BILL-2026-V7C8X9,decline
+1/1/23 11:13,123000000000903,adi.wijaya@example.com,TAD Membership,Mobile App,Ovo,,57087,0,0,0,BILL-2026-Z1A2S3,decline
+1/1/23 5:45,123000000000904,adi.wijaya@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,381,9471,BILL-2026-D4F5G6,accepted
+1/1/23 23:50,123000000000905,adi.wijaya@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,54,9852,BILL-2026-H7J8K9,accepted
+1/1/23 21:10,123000000000906,aditya.nugroho@mail.com,holdr,Mobile App,Void,Loyalty Points,108111,9906,109,9906,BILL-2026-L1P2O3,accepted
+1/1/23 21:43,123000000000907,aditya.nugroho@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,109,9797,BILL-2026-I4U5Y6,accepted
+1/1/23 11:35,123000000000908,aditya.nugroho@mail.com,holdr,Mobile App,Void,Loyalty Points,101118,9906,102,9906,BILL-2026-T7R8E9,accepted
+1/2/23 11:35,123000000000909,adnan.setiawan@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,102,9804,BILL-2026-W1Q2A3,accepted
+1/1/23 5:30,123000000000910,adnan.setiawan@mail.com,holdr,Mobile App,Void,Loyalty Points,101007,9906,102,9906,BILL-2026-S4D5F6,accepted
+1/1/23 16:48,123000000000911,adnan.setiawan@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,102,9804,BILL-2026-G7H8J9,accepted
+1/2/23 10:37,123000000000912,afina.linaty@citilink.co.id,holdr,Mobile App,Void,Loyalty Points,100000,9906,100,9906,BILL-2026-K1L2M3,accepted
+1/2/23 7:07,123000000000913,afina.linaty@citilink.co.id,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,100,9806,BILL-2026-N4B5V6,accepted
+1/2/23 6:13,123000000000914,afina.linaty@citilink.co.id,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,27,25,BILL-2026-C7X8Z9,accepted
+1/2/23 10:27,123000000000915,ahmad.maulana@mail.com,holdr,Mobile App,Wallet Redemption,Commission,26025,27435,0,0,BILL-2026-P1O2I3,accepted
+1/2/23 12:08,123000000000916,ahmad.maulana@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,250,9906,BILL-2026-U4Y5T6,accepted
+1/2/23 7:23,123000000000917,ahmad.maulana@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,861,10156,BILL-2026-R7E8W9,accepted
+1/2/23 11:12,123000000000918,akbar.hasan@mail.com,holdr,Mobile App,Perks Reward Balance,Loyalty Point,50000000,10000000,5000,10000000,BILL-2026-Q1A2S3,accepted
+1/2/23 12:45,123000000000919,akbar.hasan@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,368,100,368,BILL-2026-D4F5G6,accepted
+1/2/23 12:45,123000000000920,akbar.hasan@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Cashback & Rewards,1000000,89000,0,0,BILL-2026-H7J8K9,accepted
+1/2/23 8:53,123000000000921,aldi.prasetyo@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,50,11017,BILL-2026-L1M2N3,accepted
+1/2/23 10:01,123000000000922,aldi.prasetyo@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,10,11067,BILL-2026-B4V5C6,accepted
+1/2/23 9:57,123000000000923,aldi.prasetyo@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,23100,4734000,1,4734,BILL-2026-X7Z8P9,accepted
+1/2/23 12:33,123000000000924,amira.taqia@citilink.co.id,Web,Website,Wallet Redemption,Loyalty Points,0,0,125,1325,BILL-2026-O1I2U3,accepted
+1/3/23 22:04,123000000000925,amira.taqia@citilink.co.id,Web,Website,Wallet Redemption,Loyalty Points,0,0,50,1450,BILL-2026-Y4T5R6,accepted
+1/3/23 23:06,123000000000926,amira.taqia@citilink.co.id,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,1000,1500,1000,1500,BILL-2026-E7W8Q9,accepted
+1/3/23 22:23,123000000000927,andika.wijaya@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,10000000,500000,500,500,BILL-2026-A1S2D3,accepted
+1/3/23 23:20,123000000000928,andika.wijaya@mail.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-F4G5H6,accepted
+1/3/23 4:24,123000000000929,andika.wijaya@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,17,11077,BILL-2026-J7K8L9,accepted
+1/3/23 21:17,123000000000930,angga.saputra@citilink.co.id,holdr,Mobile App,Wallet Redemption,Cashback & Rewards,100000,208241,0,0,BILL-2026-M1N2B3,accepted
+1/3/23 23:51,123000000000931,angga.saputra@citilink.co.id,holdr,Mobile App,Wallet Redemption,Cashback & Rewards,196759,308241,0,0,BILL-2026-V4C5X6,accepted
+1/3/23 11:57,123000000000932,angga.saputra@citilink.co.id,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,60,11094,60,11094,BILL-2026-Z7A8S9,accepted
+1/3/23 23:28,123000000000933,anisa.puspita@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,600000,11034000,30,11034,BILL-2026-D1F2G3,accepted
+1/3/23 23:57,123000000000934,anisa.puspita@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,400000,11004000,20,11004,BILL-2026-H4J5K6,accepted
+1/4/23 5:16,123000000000935,anisa.puspita@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,100000,10984000,5,10984,BILL-2026-L7P8O9,accepted
+1/4/23 19:42,123000000000936,ari.pranata@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,10979,100,10979,BILL-2026-I1U2Y3,accepted
+1/4/23 5:02,123000000000937,ari.pranata@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,10879000,50,10879,BILL-2026-T4R5E6,accepted
+1/4/23 19:16,123000000000938,ari.pranata@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,50,10829,50,10829,BILL-2026-W7Q8A9,accepted
+1/4/23 17:46,123000000000939,arif.wibowo@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,500000,10779000,25,10779,BILL-2026-S1D2F3,accepted
+1/4/23 5:40,123000000000940,arif.wibowo@mail.com,TAD Membership,FnB Merchant,Topup,Loyalty Point,0,0,0,0,BILL-2026-G4H5J6,accepted
+1/4/23 19:56,123000000000941,arif.wibowo@mail.com,TAD Membership,FnB Merchant,Activation,Loyalty Point,0,0,0,0,BILL-2026-K7L8M9,accepted
+1/4/23 2:57,123000000000942,nlr@citilink.co.id,TAD Membership,Website,Subscription Renewal,Total Spending,100,0,0,0,BILL-2026-N1B2V3,expired
+1/4/23 20:46,123000000000943,nlr@citilink.co.id,Web,Website,Wallet Redemption,Loyalty Points,0,0,30,6,BILL-2026-C4X5Z6,accepted
+1/4/23 1:13,123000000000944,nlr@citilink.co.id,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-P7O8I9,accepted
+1/4/23 6:10,123000000000945,aulia.permata@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,35,1,BILL-2026-U1Y2T3,accepted
+1/4/23 13:17,123000000000946,aulia.permata@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-R4E5W6,accepted
+1/4/23 21:13,123000000000947,aulia.permata@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,35,1,BILL-2026-Q7A8S9,accepted
+1/4/23 16:44,123000000000948,ayu.lestari@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-D1F2G3,accepted
+1/4/23 20:30,123000000000949,ayu.lestari@mail.com,holdr,Mobile App,Perks Reward Balance,Loyalty Point,50000000,5000000,5000,5000000,BILL-2026-H4J5K6,accepted
+1/4/23 17:45,123000000000950,ayu.lestari@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,500,1500,1000,1500,BILL-2026-L7M8N9,accepted
+1/4/23 21:29,123000000000951,bagus.kurniawan@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,10000000,1000000,500,1000,BILL-2026-B1V2C3,accepted
+1/4/23 19:07,123000000000952,bagus.kurniawan@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-X4Z5P6,accepted
+1/4/23 11:46,123000000000953,bagus.kurniawan@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-O7I8U9,accepted
+1/4/23 1:46,123000000000954,budi.nugraha@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-Y1T2R3,accepted
+1/4/23 5:33,123000000000955,budi.nugraha@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-E4W5Q6,accepted
+1/4/23 18:30,123000000000956,budi.nugraha@mail.com,TAD Membership,Website,Activation,Total Spending,0,0,0,0,BILL-2026-A7S8D9,accepted
+1/4/23 17:18,123000000000957,budi.santoso@example.com,TAD Membership,Website,Subscription New,Total Spending,100,0,0,0,BILL-2026-F1G2H3,accepted
+1/4/23 4:19,123000000000958,budi.santoso@example.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-J4K5L6,accepted
+1/4/23 4:56,123000000000959,budi.santoso@example.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-M7N8B9,accepted
+1/4/23 18:02,123000000000960,candra.putri@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,20.24,4733000,0,4733,BILL-2026-V1C2X3,accepted
+1/4/23 22:17,123000000000961,candra.putri@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,500137,100,500137,BILL-2026-Z4A5S6,accepted
+1/4/23 12:49,123000000000962,candra.putri@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,500037000,50,500037,BILL-2026-D7F8G9,accepted
+1/4/23 4:33,123000000000963,dara.mahendra@mail.com,TAD Membership,Mobile App,Ovo,,216164,0,0,0,BILL-2026-H1J2K3,decline
+1/4/23 10:30,123000000000964,dara.mahendra@mail.com,TAD Membership,Mobile App,Ovo,,57087,0,0,0,BILL-2026-L4P5O6,decline
+1/4/23 1:40,123000000000965,dara.mahendra@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,381,9471,BILL-2026-I7U8Y9,accepted
+1/4/23 16:11,123000000000966,deni.hadi@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,54,9852,BILL-2026-T1R2E3,accepted
+1/4/23 17:58,123000000000967,deni.hadi@example.com,holdr,Mobile App,Void,Loyalty Points,108111,9906,109,9906,BILL-2026-W4Q5A6,accepted
+1/4/23 16:16,123000000000968,deni.hadi@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,109,9797,BILL-2026-S7D8F9,accepted
+1/4/23 16:53,123000000000969,dewa.kusumo@mail.com,holdr,Mobile App,Void,Loyalty Points,101118,9906,102,9906,BILL-2026-G1H2J3,accepted
+1/4/23 20:59,123000000000970,dewa.kusumo@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,102,9804,BILL-2026-K4L5M6,accepted
+1/4/23 20:15,123000000000971,dewa.kusumo@mail.com,holdr,Mobile App,Void,Loyalty Points,101007,9906,102,9906,BILL-2026-N7B8V9,accepted
+1/4/23 18:21,123000000000972,dewi.kusuma@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,102,9804,BILL-2026-C1X2Z3,accepted
+1/4/23 17:27,123000000000973,dewi.kusuma@mail.com,holdr,Mobile App,Void,Loyalty Points,100000,9906,100,9906,BILL-2026-P4O5I6,accepted
+1/4/23 21:35,123000000000974,dewi.kusuma@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,100,9806,BILL-2026-U7Y8T9,accepted
+1/4/23 1:07,123000000000975,dian.pratama@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,27,25,BILL-2026-R1E2W3,accepted
+1/4/23 3:15,123000000000976,dian.pratama@mail.com,holdr,Mobile App,Wallet Redemption,Commission,26025,27435,0,0,BILL-2026-Q4A5S6,accepted
+1/4/23 5:59,123000000000977,dian.pratama@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,250,9906,BILL-2026-D7F8G9,accepted
+1/4/23 13:20,123000000000978,dian.purnama@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,861,10156,BILL-2026-H1J2K3,accepted
+1/4/23 18:16,123000000000979,dian.purnama@mail.com,holdr,Mobile App,Perks Reward Balance,Loyalty Point,50000000,10000000,5000,10000000,BILL-2026-L4M5N6,accepted
+1/4/23 21:52,123000000000980,dian.purnama@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,368,100,368,BILL-2026-B7V8C9,accepted
+1/4/23 18:18,123000000000981,dicky.pranowo@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Cashback & Rewards,1000000,89000,0,0,BILL-2026-X1Z2P3,accepted
+1/4/23 2:35,123000000000982,dicky.pranowo@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,50,11017,BILL-2026-O4I5U6,accepted
+1/4/23 16:07,123000000000983,dicky.pranowo@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,10,11067,BILL-2026-Y7T8R9,accepted
+1/4/23 6:23,123000000000984,dinda.nurul@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,23100,4734000,1,4734,BILL-2026-E1W2Q3,accepted
+1/4/23 16:27,123000000000985,dinda.nurul@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,125,1325,BILL-2026-A4S5D6,accepted
+1/4/23 17:11,123000000000986,dinda.nurul@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,50,1450,BILL-2026-F7G8H9,accepted
+1/4/23 1:19,123000000000987,dini.fitriani@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,1000,1500,1000,1500,BILL-2026-J1K2L3,accepted
+1/4/23 1:22,123000000000988,dini.fitriani@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,10000000,500000,500,500,BILL-2026-M4N5B6,accepted
+1/4/23 17:44,123000000000989,dini.fitriani@mail.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-V7C8X9,accepted
+1/4/23 17:53,123000000000990,dini.nurhayati@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,17,11077,BILL-2026-Z1A2S3,accepted
+1/4/23 22:33,123000000000991,dini.nurhayati@mail.com,holdr,Mobile App,Wallet Redemption,Cashback & Rewards,100000,208241,0,0,BILL-2026-D4F5G6,accepted
+1/4/23 6:10,123000000000992,dini.nurhayati@mail.com,holdr,Mobile App,Wallet Redemption,Cashback & Rewards,196759,308241,0,0,BILL-2026-H7J8K9,accepted
+1/4/23 1:37,123000000000993,eka.suryanto@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,60,11094,60,11094,BILL-2026-L1P2O3,accepted
+1/4/23 20:38,123000000000994,eka.suryanto@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,600000,11034000,30,11034,BILL-2026-I4U5Y6,accepted
+1/4/23 18:59,123000000000995,eka.suryanto@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,400000,11004000,20,11004,BILL-2026-T7R8E9,accepted
+1/4/23 23:24,123000000000996,fahri.utomo@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,100000,10984000,5,10984,BILL-2026-W1Q2A3,accepted
+1/4/23 4:56,123000000000997,fahri.utomo@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,10979,100,10979,BILL-2026-S4D5F6,accepted
+1/4/23 22:21,123000000000998,fahri.utomo@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,10879000,50,10879,BILL-2026-G7H8J9,accepted
+1/4/23 14:58,123000000000999,faisal.ibrahim@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,50,10829,50,10829,BILL-2026-K1L2M3,accepted
+1/4/23 17:45,123000000001000,faisal.ibrahim@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,500000,10779000,25,10779,BILL-2026-N4B5V6,accepted
+1/4/23 19:37,123000000001001,faisal.ibrahim@mail.com,TAD Membership,FnB Merchant,Topup,Loyalty Point,0,0,0,0,BILL-2026-C7X8Z9,accepted
+1/4/23 16:47,123000000001002,farida.novianti@mail.com,TAD Membership,FnB Merchant,Activation,Loyalty Point,0,0,0,0,BILL-2026-P1O2I3,accepted
+1/4/23 12:55,123000000001003,farida.novianti@mail.com,TAD Membership,Website,Subscription Renewal,Total Spending,100,0,0,0,BILL-2026-U4Y5T6,expired
+1/4/23 20:14,123000000001004,farida.novianti@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,30,6,BILL-2026-R7E8W9,accepted
+1/4/23 18:15,123000000001005,fitriani.sari@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-Q1A2S3,accepted
+1/4/23 2:17,123000000001006,fitriani.sari@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,35,1,BILL-2026-D4F5G6,accepted
+1/4/23 12:39,123000000001007,fitriani.sari@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-H7J8K9,accepted
+1/4/23 20:50,123000000001008,fitrianto.wibisono@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,35,1,BILL-2026-L1M2N3,accepted
+1/4/23 20:42,123000000001009,fitrianto.wibisono@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-B4V5C6,accepted
+1/4/23 16:02,123000000001010,fitrianto.wibisono@mail.com,holdr,Mobile App,Perks Reward Balance,Loyalty Point,50000000,5000000,5000,5000000,BILL-2026-X7Z8P9,accepted
+1/4/23 18:11,123000000001011,gita.puspita@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,500,1500,1000,1500,BILL-2026-O1I2U3,accepted
+1/4/23 19:24,123000000001012,gita.puspita@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,10000000,1000000,500,1000,BILL-2026-Y4T5R6,accepted
+1/5/23 13:33,123000000001013,gita.puspita@example.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-E7W8Q9,accepted
+1/5/23 18:55,123000000001014,hadi.saputra@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-A1S2D3,accepted
+1/5/23 18:24,123000000001015,hadi.saputra@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-F4G5H6,accepted
+1/5/23 21:32,123000000001016,hadi.saputra@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-J7K8L9,accepted
+1/5/23 19:54,123000000001017,hafizah.utami@mail.com,TAD Membership,Website,Activation,Total Spending,0,0,0,0,BILL-2026-M1N2B3,accepted
+1/5/23 17:12,123000000001018,hafizah.utami@mail.com,TAD Membership,Website,Subscription New,Total Spending,100,0,0,0,BILL-2026-V4C5X6,accepted
+1/5/23 20:24,123000000001019,hafizah.utami@mail.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-Z7A8S9,accepted
+1/5/23 19:12,123000000001020,hasan.basri@example.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-D1F2G3,accepted
+1/5/23 16:53,123000000001021,hasan.basri@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,20.24,4733000,0,4733,BILL-2026-H4J5K6,accepted
+1/5/23 20:47,123000000001022,hasan.basri@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,500137,100,500137,BILL-2026-L7P8O9,accepted
+1/5/23 20:35,123000000001023,hendra.purnomo@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,500037000,50,500037,BILL-2026-I1U2Y3,accepted
+1/5/23 21:35,123000000001024,hendra.purnomo@mail.com,TAD Membership,Mobile App,Ovo,,216164,0,0,0,BILL-2026-T4R5E6,decline
+1/5/23 21:43,123000000001025,hendra.purnomo@mail.com,TAD Membership,Mobile App,Ovo,,57087,0,0,0,BILL-2026-W7Q8A9,decline
+1/5/23 19:39,123000000001026,ihsan.harahap@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,381,9471,BILL-2026-S1D2F3,accepted
+1/5/23 22:22,123000000001027,ihsan.harahap@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,54,9852,BILL-2026-G4H5J6,accepted
+1/5/23 22:22,123000000001028,ihsan.harahap@mail.com,holdr,Mobile App,Void,Loyalty Points,108111,9906,109,9906,BILL-2026-K7L8M9,accepted
+1/5/23 15:52,123000000001029,imam.santoso@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,109,9797,BILL-2026-N1B2V3,accepted
+1/5/23 18:32,123000000001030,imam.santoso@mail.com,holdr,Mobile App,Void,Loyalty Points,101118,9906,102,9906,BILL-2026-C4X5Z6,accepted
+1/5/23 22:50,123000000001031,imam.santoso@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,102,9804,BILL-2026-P7O8I9,accepted
+1/5/23 15:48,123000000001032,indah.permata@example.com,holdr,Mobile App,Void,Loyalty Points,101007,9906,102,9906,BILL-2026-U1Y2T3,accepted
+1/5/23 16:23,123000000001033,indah.permata@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,102,9804,BILL-2026-R4E5W6,accepted
+1/5/23 20:14,123000000001034,indah.permata@example.com,holdr,Mobile App,Void,Loyalty Points,100000,9906,100,9906,BILL-2026-Q7A8S9,accepted
+1/5/23 16:49,123000000001035,indah.putri@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,100,9806,BILL-2026-D1F2G3,accepted
+1/5/23 10:51,123000000001036,indah.putri@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,27,25,BILL-2026-H4J5K6,accepted
+1/5/23 9:40,123000000001037,indah.putri@mail.com,holdr,Mobile App,Wallet Redemption,Commission,26025,27435,0,0,BILL-2026-L7M8N9,accepted
+1/5/23 17:13,123000000001038,indah.wulandari@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,250,9906,BILL-2026-B1V2C3,accepted
+1/5/23 15:38,123000000001039,indah.wulandari@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,861,10156,BILL-2026-X4Z5P6,accepted
+1/5/23 16:16,123000000001040,indah.wulandari@mail.com,holdr,Mobile App,Perks Reward Balance,Loyalty Point,50000000,10000000,5000,10000000,BILL-2026-O7I8U9,accepted
+1/5/23 18:10,123000000001041,iqbal.ramadhan@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,368,100,368,BILL-2026-Y1T2R3,accepted
+1/5/23 18:42,123000000001042,iqbal.ramadhan@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Cashback & Rewards,1000000,89000,0,0,BILL-2026-E4W5Q6,accepted
+1/5/23 15:52,123000000001043,iqbal.ramadhan@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,50,11017,BILL-2026-A7S8D9,accepted
+1/5/23 22:17,123000000001044,irfan.hakim@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,10,11067,BILL-2026-F1G2H3,accepted
+1/5/23 15:12,123000000001045,irfan.hakim@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,23100,4734000,1,4734,BILL-2026-J4K5L6,accepted
+1/5/23 18:01,123000000001046,irfan.hakim@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,125,1325,BILL-2026-M7N8B9,accepted
+1/5/23 18:01,123000000001047,joko.wibowo@example.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,50,1450,BILL-2026-V1C2X3,accepted
+1/5/23 18:29,123000000001048,joko.wibowo@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,1000,1500,1000,1500,BILL-2026-Z4A5S6,accepted
+1/5/23 18:57,123000000001049,joko.wibowo@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,10000000,500000,500,500,BILL-2026-D7F8G9,accepted
+1/5/23 16:37,123000000001050,kurnia.dewi@example.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-H1J2K3,accepted
+1/5/23 22:34,123000000001051,kurnia.dewi@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,17,11077,BILL-2026-L4P5O6,accepted
+1/5/23 17:30,123000000001052,kurnia.dewi@example.com,holdr,Mobile App,Wallet Redemption,Cashback & Rewards,100000,208241,0,0,BILL-2026-I7U8Y9,accepted
+1/5/23 19:51,123000000001053,lila.pratiwi@mail.com,holdr,Mobile App,Wallet Redemption,Cashback & Rewards,196759,308241,0,0,BILL-2026-T1R2E3,accepted
+1/5/23 19:29,123000000001054,lila.pratiwi@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,60,11094,60,11094,BILL-2026-W4Q5A6,accepted
+1/5/23 11:45,123000000001055,lila.pratiwi@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,600000,11034000,30,11034,BILL-2026-S7D8F9,accepted
+1/5/23 8:59,123000000001056,lina.saraswati@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,400000,11004000,20,11004,BILL-2026-G1H2J3,accepted
+1/5/23 21:49,123000000001057,lina.saraswati@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,100000,10984000,5,10984,BILL-2026-K4L5M6,accepted
+1/5/23 15:28,123000000001058,lina.saraswati@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,10979,100,10979,BILL-2026-N7B8V9,accepted
+1/5/23 17:05,123000000001059,lina.susanti@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,10879000,50,10879,BILL-2026-C1X2Z3,accepted
+1/5/23 11:31,123000000001060,lina.susanti@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,50,10829,50,10829,BILL-2026-P4O5I6,accepted
+1/5/23 19:29,123000000001061,lina.susanti@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,500000,10779000,25,10779,BILL-2026-U7Y8T9,accepted
+1/5/23 21:34,123000000001062,maman.firmansyah@example.com,TAD Membership,FnB Merchant,Topup,Loyalty Point,0,0,0,0,BILL-2026-R1E2W3,accepted
+1/5/23 21:31,123000000001063,maman.firmansyah@example.com,TAD Membership,FnB Merchant,Activation,Loyalty Point,0,0,0,0,BILL-2026-Q4A5S6,accepted
+1/6/23 11:12,123000000001064,maman.firmansyah@example.com,TAD Membership,Website,Subscription Renewal,Total Spending,100,0,0,0,BILL-2026-D7F8G9,expired
+1/6/23 20:48,123000000001065,maya.surya@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,30,6,BILL-2026-H1J2K3,accepted
+1/6/23 8:18,123000000001066,maya.surya@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-L4M5N6,accepted
+1/6/23 13:56,123000000001067,maya.surya@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,35,1,BILL-2026-B7V8C9,accepted
+1/6/23 7:57,123000000001068,mega.sari@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-X1Z2P3,accepted
+1/6/23 0:09,123000000001069,mega.sari@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,35,1,BILL-2026-O4I5U6,accepted
+1/6/23 23:31,123000000001070,mega.sari@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-Y7T8R9,accepted
+1/6/23 12:00,123000000001071,nia.rahayu@example.com,holdr,Mobile App,Perks Reward Balance,Loyalty Point,50000000,5000000,5000,5000000,BILL-2026-E1W2Q3,accepted
+1/6/23 21:06,123000000001072,nia.rahayu@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,500,1500,1000,1500,BILL-2026-A4S5D6,accepted
+1/6/23 19:23,123000000001073,nia.rahayu@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,10000000,1000000,500,1000,BILL-2026-F7G8H9,accepted
+1/6/23 20:23,123000000001074,nisa.setiawan@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-J1K2L3,accepted
+1/6/23 12:26,123000000001075,nisa.setiawan@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-M4N5B6,accepted
+1/6/23 20:42,123000000001076,nisa.setiawan@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-V7C8X9,accepted
+1/6/23 23:21,123000000001077,nita.kartika@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-Z1A2S3,accepted
+1/6/23 23:07,123000000001078,nita.kartika@mail.com,TAD Membership,Website,Activation,Total Spending,0,0,0,0,BILL-2026-D4F5G6,accepted
+1/6/23 19:45,123000000001079,nita.kartika@mail.com,TAD Membership,Website,Subscription New,Total Spending,100,0,0,0,BILL-2026-H7J8K9,accepted
+1/6/23 19:25,123000000001080,nita.pangestu@mail.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-L1P2O3,accepted
+1/6/23 19:25,123000000001081,nita.pangestu@mail.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-I4U5Y6,accepted
+1/6/23 19:22,123000000001082,nita.pangestu@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,20.24,4733000,0,4733,BILL-2026-T7R8E9,accepted
+1/6/23 9:47,123000000001083,nurul.hidayati@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,500137,100,500137,BILL-2026-W1Q2A3,accepted
+1/6/23 9:46,123000000001084,nurul.hidayati@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,500037000,50,500037,BILL-2026-S4D5F6,accepted
+1/6/23 12:06,123000000001085,nurul.hidayati@mail.com,TAD Membership,Mobile App,Ovo,,216164,0,0,0,BILL-2026-G7H8J9,decline
+1/6/23 5:27,123000000001086,nurul.syifach@citilink.co.id,TAD Membership,Mobile App,Ovo,,57087,0,0,0,BILL-2026-K1L2M3,decline
+1/6/23 20:32,123000000001087,nurul.syifach@citilink.co.id,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,381,9471,BILL-2026-N4B5V6,accepted
+1/6/23 12:15,123000000001088,nurul.syifach@citilink.co.id,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,54,9852,BILL-2026-C7X8Z9,accepted
+1/6/23 18:35,123000000001089,oka.putra@example.com,holdr,Mobile App,Void,Loyalty Points,108111,9906,109,9906,BILL-2026-P1O2I3,accepted
+1/6/23 22:19,123000000001090,oka.putra@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,109,9797,BILL-2026-U4Y5T6,accepted
+1/7/23 22:48,123000000001091,oka.putra@example.com,holdr,Mobile App,Void,Loyalty Points,101118,9906,102,9906,BILL-2026-R7E8W9,accepted
+1/7/23 13:14,123000000001092,citisport@citilink.co.id,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,102,9804,BILL-2026-Q1A2S3,accepted
+1/7/23 19:04,123000000001093,citisport@citilink.co.id,holdr,Mobile App,Void,Loyalty Points,101007,9906,102,9906,BILL-2026-D4F5G6,accepted
+1/7/23 9:28,123000000001094,citisport@citilink.co.id,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,102,9804,BILL-2026-H7J8K9,accepted
+1/7/23 22:27,123000000001095,prita.dewanti@example.com,holdr,Mobile App,Void,Loyalty Points,100000,9906,100,9906,BILL-2026-L1M2N3,accepted
+1/7/23 23:04,123000000001096,prita.dewanti@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,100,9806,BILL-2026-B4V5C6,accepted
+1/7/23 9:16,123000000001097,prita.dewanti@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,27,25,BILL-2026-X7Z8P9,accepted
+1/7/23 23:48,123000000001098,raka.susilo@mail.com,holdr,Mobile App,Wallet Redemption,Commission,26025,27435,0,0,BILL-2026-O1I2U3,accepted
+1/7/23 22:07,123000000001099,raka.susilo@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,250,9906,BILL-2026-Y4T5R6,accepted
+1/7/23 23:22,123000000001100,raka.susilo@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,861,10156,BILL-2026-E7W8Q9,accepted
+1/7/23 9:03,123000000001101,ratna.puspitasari@mail.com,holdr,Mobile App,Perks Reward Balance,Loyalty Point,50000000,10000000,5000,10000000,BILL-2026-A1S2D3,accepted
+1/7/23 3:18,123000000001102,ratna.puspitasari@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,368,100,368,BILL-2026-F4G5H6,accepted
+1/7/23 6:18,123000000001103,ratna.puspitasari@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Cashback & Rewards,1000000,89000,0,0,BILL-2026-J7K8L9,accepted
+1/8/23 22:47,123000000001104,rendi.wijaya@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,50,11017,BILL-2026-M1N2B3,accepted
+1/8/23 0:56,123000000001105,rendi.wijaya@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,10,11067,BILL-2026-V4C5X6,accepted
+1/8/23 6:27,123000000001106,rendi.wijaya@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,23100,4734000,1,4734,BILL-2026-Z7A8S9,accepted
+1/8/23 21:45,123000000001107,reza.prasetya@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,125,1325,BILL-2026-D1F2G3,accepted
+1/8/23 18:02,123000000001108,reza.prasetya@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,50,1450,BILL-2026-H4J5K6,accepted
+1/8/23 18:36,123000000001109,reza.prasetya@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,1000,1500,1000,1500,BILL-2026-L7P8O9,accepted
+1/8/23 15:59,123000000001110,rina.anggraeni@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,10000000,500000,500,500,BILL-2026-I1U2Y3,accepted
+1/8/23 15:52,123000000001111,rina.anggraeni@mail.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-T4R5E6,accepted
+1/8/23 1:30,123000000001112,rina.anggraeni@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,17,11077,BILL-2026-W7Q8A9,accepted
+1/8/23 19:46,123000000001113,rina.purnama@example.com,holdr,Mobile App,Wallet Redemption,Cashback & Rewards,100000,208241,0,0,BILL-2026-S1D2F3,accepted
+1/8/23 21:13,123000000001114,rina.purnama@example.com,holdr,Mobile App,Wallet Redemption,Cashback & Rewards,196759,308241,0,0,BILL-2026-G4H5J6,accepted
+1/8/23 20:39,123000000001115,rina.purnama@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,60,11094,60,11094,BILL-2026-K7L8M9,accepted
+1/8/23 4:20,123000000001116,rina.susanto@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,600000,11034000,30,11034,BILL-2026-N1B2V3,accepted
+1/8/23 18:13,123000000001117,rina.susanto@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,400000,11004000,20,11004,BILL-2026-C4X5Z6,accepted
+1/8/23 5:38,123000000001118,rina.susanto@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,100000,10984000,5,10984,BILL-2026-P7O8I9,accepted
+1/8/23 23:29,123000000001119,rini.pertiwi@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,10979,100,10979,BILL-2026-U1Y2T3,accepted
+1/8/23 21:03,123000000001120,rini.pertiwi@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,10879000,50,10879,BILL-2026-R4E5W6,accepted
+1/8/23 18:24,123000000001121,rini.pertiwi@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,50,10829,50,10829,BILL-2026-Q7A8S9,accepted
+1/8/23 15:35,123000000001122,riza.ayuningtyas@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,500000,10779000,25,10779,BILL-2026-D1F2G3,accepted
+1/8/23 22:00,123000000001123,riza.ayuningtyas@mail.com,TAD Membership,FnB Merchant,Topup,Loyalty Point,0,0,0,0,BILL-2026-H4J5K6,accepted
+1/8/23 1:17,123000000001124,riza.ayuningtyas@mail.com,TAD Membership,FnB Merchant,Activation,Loyalty Point,0,0,0,0,BILL-2026-L7M8N9,accepted
+1/8/23 19:06,123000000001125,rizal.saputra@mail.com,TAD Membership,Website,Subscription Renewal,Total Spending,100,0,0,0,BILL-2026-B1V2C3,expired
+1/8/23 16:37,123000000001126,rizal.saputra@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,30,6,BILL-2026-X4Z5P6,accepted
+1/8/23 22:18,123000000001127,rizal.saputra@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-O7I8U9,accepted
+1/8/23 23:14,123000000001128,rizki.hidayat@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,35,1,BILL-2026-Y1T2R3,accepted
+1/8/23 3:00,123000000001129,rizki.hidayat@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-E4W5Q6,accepted
+1/8/23 17:36,123000000001130,rizki.hidayat@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,35,1,BILL-2026-A7S8D9,accepted
+1/8/23 16:27,123000000001131,rizki.pratama@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-F1G2H3,accepted
+1/8/23 16:54,123000000001132,rizki.pratama@mail.com,holdr,Mobile App,Perks Reward Balance,Loyalty Point,50000000,5000000,5000,5000000,BILL-2026-J4K5L6,accepted
+1/8/23 0:48,123000000001133,rizki.pratama@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,500,1500,1000,1500,BILL-2026-M7N8B9,accepted
+1/8/23 22:37,123000000001134,rizky.aditya@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,10000000,1000000,500,1000,BILL-2026-V1C2X3,accepted
+1/8/23 0:45,123000000001135,rizky.aditya@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-Z4A5S6,accepted
+1/8/23 23:14,123000000001136,rizky.aditya@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-D7F8G9,accepted
+1/8/23 3:59,123000000001137,sari.indah@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-H1J2K3,accepted
+1/8/23 1:17,123000000001138,sari.indah@mail.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-L4P5O6,accepted
+1/8/23 15:45,123000000001139,sari.indah@mail.com,TAD Membership,Website,Activation,Total Spending,0,0,0,0,BILL-2026-I7U8Y9,accepted
+1/8/23 17:48,123000000001140,siska.pangestu@mail.com,TAD Membership,Website,Subscription New,Total Spending,100,0,0,0,BILL-2026-T1R2E3,accepted
+1/8/23 20:34,123000000001141,siska.pangestu@mail.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-W4Q5A6,accepted
+1/8/23 20:26,123000000001142,siska.pangestu@mail.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-S7D8F9,accepted
+1/9/23 16:22,123000000001143,siti.aisyah@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,20.24,4733000,0,4733,BILL-2026-G1H2J3,accepted
+1/9/23 18:08,123000000001144,siti.aisyah@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,500137,100,500137,BILL-2026-K4L5M6,accepted
+1/9/23 14:49,123000000001145,siti.aisyah@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,500037000,50,500037,BILL-2026-N7B8V9,accepted
+1/9/23 11:50,123000000001146,siti.nurhayati@example.com,TAD Membership,Mobile App,Ovo,,216164,0,0,0,BILL-2026-C1X2Z3,decline
+1/9/23 20:59,123000000001147,siti.nurhayati@example.com,TAD Membership,Mobile App,Ovo,,57087,0,0,0,BILL-2026-P4O5I6,decline
+1/9/23 17:30,123000000001148,siti.nurhayati@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,381,9471,BILL-2026-U7Y8T9,accepted
+1/9/23 15:38,123000000001149,sugiarto@citilink.co.id,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,54,9852,BILL-2026-R1E2W3,accepted
+1/9/23 19:15,123000000001150,sugiarto@citilink.co.id,holdr,Mobile App,Void,Loyalty Points,108111,9906,109,9906,BILL-2026-Q4A5S6,accepted
+1/9/23 18:15,123000000001151,sugiarto@citilink.co.id,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,109,9797,BILL-2026-D7F8G9,accepted
+1/9/23 16:50,123000000001152,tika.wardani@mail.com,holdr,Mobile App,Void,Loyalty Points,101118,9906,102,9906,BILL-2026-H1J2K3,accepted
+1/9/23 12:18,123000000001153,tika.wardani@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,102,9804,BILL-2026-L4M5N6,accepted
+1/9/23 19:10,123000000001154,tika.wardani@mail.com,holdr,Mobile App,Void,Loyalty Points,101007,9906,102,9906,BILL-2026-B7V8C9,accepted
+1/9/23 22:27,123000000001155,tono.hidayat@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,102,9804,BILL-2026-X1Z2P3,accepted
+1/9/23 17:33,123000000001156,tono.hidayat@example.com,holdr,Mobile App,Void,Loyalty Points,100000,9906,100,9906,BILL-2026-O4I5U6,accepted
+1/9/23 18:03,123000000001157,tono.hidayat@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,100,9806,BILL-2026-Y7T8R9,accepted
+1/9/23 13:26,123000000001158,ulfa.ramadhanti@citilink.co.id,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,27,25,BILL-2026-E1W2Q3,accepted
+1/9/23 20:44,123000000001159,ulfa.ramadhanti@citilink.co.id,holdr,Mobile App,Wallet Redemption,Commission,26025,27435,0,0,BILL-2026-A4S5D6,accepted
+1/9/23 5:51,123000000001160,ulfa.ramadhanti@citilink.co.id,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,250,9906,BILL-2026-F7G8H9,accepted
+1/9/23 23:18,123000000001161,umar.syah@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,861,10156,BILL-2026-J1K2L3,accepted
+1/9/23 15:31,123000000001162,umar.syah@example.com,holdr,Mobile App,Perks Reward Balance,Loyalty Point,50000000,10000000,5000,10000000,BILL-2026-M4N5B6,accepted
+1/9/23 14:24,123000000001163,umar.syah@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,368,100,368,BILL-2026-V7C8X9,accepted
+1/9/23 15:32,123000000001164,vita.pratiwi@example.com,TAD Membership,FnB Merchant,Wallet Topup,Cashback & Rewards,1000000,89000,0,0,BILL-2026-Z1A2S3,accepted
+1/9/23 18:22,123000000001165,vita.pratiwi@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,50,11017,BILL-2026-D4F5G6,accepted
+1/9/23 17:01,123000000001166,vita.pratiwi@example.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,10,11067,BILL-2026-H7J8K9,accepted
+1/9/23 17:09,123000000001167,wahyu.santoso@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,23100,4734000,1,4734,BILL-2026-L1P2O3,accepted
+1/9/23 19:27,123000000001168,wahyu.santoso@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,125,1325,BILL-2026-I4U5Y6,accepted
+1/9/23 21:55,123000000001169,wahyu.santoso@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,50,1450,BILL-2026-T7R8E9,accepted
+1/9/23 15:56,123000000001170,wahyu.setiawan@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,1000,1500,1000,1500,BILL-2026-W1Q2A3,accepted
+1/9/23 16:55,123000000001171,wahyu.setiawan@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,10000000,500000,500,500,BILL-2026-S4D5F6,accepted
+1/9/23 21:45,123000000001172,wahyu.setiawan@example.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-G7H8J9,accepted
+1/9/23 18:57,123000000001173,wahyudi.kurniawan@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,17,11077,BILL-2026-K1L2M3,accepted
+1/9/23 21:11,123000000001174,wahyudi.kurniawan@mail.com,holdr,Mobile App,Wallet Redemption,Cashback & Rewards,100000,208241,0,0,BILL-2026-N4B5V6,accepted
+1/9/23 11:42,123000000001175,wahyudi.kurniawan@mail.com,holdr,Mobile App,Wallet Redemption,Cashback & Rewards,196759,308241,0,0,BILL-2026-C7X8Z9,accepted
+1/9/23 20:17,123000000001176,winda.riyadi@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,60,11094,60,11094,BILL-2026-P1O2I3,accepted
+1/9/23 15:53,123000000001177,winda.riyadi@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,600000,11034000,30,11034,BILL-2026-U4Y5T6,accepted
+1/9/23 18:24,123000000001178,winda.riyadi@mail.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,400000,11004000,20,11004,BILL-2026-R7E8W9,accepted
+1/9/23 5:14,123000000001179,xena.indriani@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,100000,10984000,5,10984,BILL-2026-Q1A2S3,accepted
+1/9/23 16:43,123000000001180,xena.indriani@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,10979,100,10979,BILL-2026-D4F5G6,accepted
+1/9/23 20:24,123000000001181,xena.indriani@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,10879000,50,10879,BILL-2026-H7J8K9,accepted
+1/9/23 16:10,123000000001182,yani.kusuma@example.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,50,10829,50,10829,BILL-2026-L1M2N3,accepted
+1/9/23 7:47,123000000001183,yani.kusuma@example.com,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,500000,10779000,25,10779,BILL-2026-B4V5C6,accepted
+1/9/23 21:23,123000000001184,yani.kusuma@example.com,TAD Membership,FnB Merchant,Topup,Loyalty Point,0,0,0,0,BILL-2026-X7Z8P9,accepted
+1/9/23 18:38,123000000001185,yulia.rahayu@mail.com,TAD Membership,FnB Merchant,Activation,Loyalty Point,0,0,0,0,BILL-2026-O1I2U3,accepted
+1/9/23 21:35,123000000001186,yulia.rahayu@mail.com,TAD Membership,Website,Subscription Renewal,Total Spending,100,0,0,0,BILL-2026-Y4T5R6,expired
+1/9/23 13:54,123000000001187,yulia.rahayu@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,30,6,BILL-2026-E7W8Q9,accepted
+1/9/23 18:28,123000000001188,yuni.handayani@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-A1S2D3,accepted
+1/9/23 16:30,123000000001189,yuni.handayani@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,35,1,BILL-2026-F4G5H6,accepted
+1/9/23 16:21,123000000001190,yuni.handayani@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-J7K8L9,accepted
+1/9/23 16:16,123000000001191,yusuf.hartono@mail.com,Web,Website,Wallet Redemption,Loyalty Points,0,0,35,1,BILL-2026-M1N2B3,accepted
+1/9/23 15:46,123000000001192,yusuf.hartono@mail.com,TAD Membership,Website,Wallet Topup,Loyalty Points,700000,36000,35,36,BILL-2026-V4C5X6,accepted
+1/9/23 23:11,123000000001193,yusuf.hartono@mail.com,holdr,Mobile App,Perks Reward Balance,Loyalty Point,50000000,5000000,5000,5000000,BILL-2026-Z7A8S9,accepted
+1/9/23 23:07,123000000001194,zahara.z@citilink.co.id,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,500,1500,1000,1500,BILL-2026-D1F2G3,accepted
+1/9/23 22:07,123000000001195,zahara.z@citilink.co.id,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,10000000,1000000,500,1000,BILL-2026-H4J5K6,accepted
+1/9/23 20:25,123000000001196,zahara.z@citilink.co.id,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-L7P8O9,accepted
+1/9/23 20:52,123000000001197,zainal.abidin@example.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-I1U2Y3,accepted
+1/9/23 21:48,123000000001198,zainal.abidin@example.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-T4R5E6,accepted
+1/9/23 21:08,123000000001199,zainal.abidin@example.com,TAD Membership,Referral,Activation,Loyalty Point,0,0,0,0,BILL-2026-W7Q8A9,accepted
+1/9/23 21:28,123000000001200,afina.linaty@citilink.co.id,TAD Membership,Website,Activation,Total Spending,0,0,0,0,BILL-2026-S1D2F3,accepted
+1/9/23 22:06,123000000001201,ahmad.maulana@mail.com,TAD Membership,Website,Subscription New,Total Spending,100,0,0,0,BILL-2026-G4H5J6,accepted
+1/9/23 22:37,123000000001202,akbar.hasan@mail.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-K7L8M9,accepted
+1/9/23 22:54,123000000001203,aldi.prasetyo@mail.com,TAD Membership,Website,Activation,Loyalty Point,0,0,0,0,BILL-2026-N1B2V3,accepted
+1/9/23 22:28,123000000001204,amira.taqia@citilink.co.id,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,20.24,4733000,0,4733,BILL-2026-C4X5Z6,accepted
+1/9/23 23:06,123000000001205,andika.wijaya@mail.com,TAD Membership,FnB Merchant,Topup Reward,Loyalty Points,100,500137,100,500137,BILL-2026-P7O8I9,accepted
+1/9/23 23:37,123000000001206,angga.saputra@citilink.co.id,TAD Membership,FnB Merchant,Wallet Topup,Loyalty Points,1000000,500037000,50,500037,BILL-2026-U1Y2T3,accepted
+1/9/23 23:54,123000000001207,anisa.puspita@mail.com,TAD Membership,Mobile App,Ovo,,216164,0,0,0,BILL-2026-R4E5W6,decline
+1/9/23 22:28,123000000001208,ari.pranata@mail.com,TAD Membership,Mobile App,Ovo,,57087,0,0,0,BILL-2026-Q7A8S9,decline
+1/9/23 22:06,123000000001209,arif.wibowo@mail.com,holdr,Mobile App,Wallet Redemption,Loyalty Points,0,0,381,9471,BILL-2026-D1F2G3,accepted
